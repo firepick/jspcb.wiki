@@ -56,3 +56,12 @@ FireSight quickly matches the PCB subsection and tells us that a single match oc
 
 <a href="https://raw.githubusercontent.com/firepick/jspcb/master/doc/ruler-match.png"> 
     <img src="https://raw.githubusercontent.com/firepick/jspcb/master/doc/ruler-match.png" height=200px></a>
+
+Yay! We located our PCB!
+
+### Considerations
+FireSight uses OpenCV _matchTemplate_ to match a template within an image. It does so by "sliding the template over the image", 
+and will return the position with the highest pixel-to-pixel correspondence. Because the correspondence is pixel-by-pixel,
+we have to make sure that our matching template is the same pixels/mm scale as the image. In other words, we need to know
+how far away the PCB is so that we can calculate its image width. That image width allows us to calculate the PNG
+width of our chosen subsection. 
