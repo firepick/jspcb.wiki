@@ -33,7 +33,7 @@ With template in hand, we can use FireSight to find out the image location of ou
 
 FireSight quickly matches the PCB subsection and tells us that a single match occured at (160,229):
 
-<code>
+<pre>
 {
   "s1":{},
   "matches":{
@@ -52,7 +52,7 @@ FireSight quickly matches the PCB subsection and tells us that a single match oc
   },
   "s3":{}
 }
-</code>
+</pre>
 
-<a href="https://raw.githubusercontent.com/firepick/jspcb/master/doc/match.png"> 
-    <img src="https://raw.githubusercontent.com/firepick/jspcb/master/doc/match.png" height=200px></a>
+<a href="https://raw.githubusercontent.com/firepick/jspcb/master/doc/ruler-match.png"> 
+    <img src="https://raw.githubusercontent.com/firepick/jspcb/master/doc/ruler-match.png" height=200px></a>
