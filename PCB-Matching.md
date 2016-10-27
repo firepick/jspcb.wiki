@@ -21,8 +21,8 @@ We run **jspcb** with [gerber-template.json](https://github.com/firepick/jspcb/b
 `jspcb -j json/gerber-template.json`
 
 We don't want to use the entire PCB as a matching template. Instead, we want to use just a small section.
-The `bounds` attribute of the **jspcb** JSON transformation file lets us choose that PCB subsection easily
-and  **jspcb** quickly generates an image of the PCB subsection using the Gerber file description:
+The `bounds` attribute of the **jspcb** JSON transformation file lets us choose that PCB subsection easily.
+Using the Gerber files, **jspcb** quickly generates an image of the PCB that looks surprisingly realistic:
 
 <a href="https://raw.githubusercontent.com/firepick/jspcb/master/doc/ruler-tmplt.png"> 
     <img src="https://raw.githubusercontent.com/firepick/jspcb/master/doc/ruler-tmplt.png" height=200px></a>
