@@ -1,12 +1,15 @@
 ### Generating computer vision PCB matching templates
 A common pick and place (PnP) challenge is to pinpoint the printed circuit
 board location with respect to the PnP machine. PCB calibration is
-commonly accomplished using computer vision to match a fiducial marker.
+commonly accomplished using computer vision to match a fiducial marker, which
+can be simply be a screw hole centered on a copper circular pad.
 To support PnP automation, the industry normally requires that
 the board designer place multiple [PCB fiducials](http://www.denatechnologies.com/capabilities/pcb-fiducial-guidelines/)
 on a board so that the PnP machines can calibrate PCB position.
+(as a side note, one wonders if the assymetry of screwholes in PCBs is from their use as
+fiducial markers)
 
-For DIY hobbyists, creating ad hoc PCBs in low volumes, it may be interesting to
+For DIY hobbyists, creating ad hoc tiny PCBs in low volumes, it may be interesting to
 skip PCB fiducials and just use the PCB itself as a matching template.
 Specifically, we can use **jspcb** to generate a computer vision matching template 
 from the Gerber files alone.
@@ -65,3 +68,11 @@ and will return the position with the highest pixel-to-pixel correspondence. Bec
 we have to make sure that our matching template is the same pixels/mm scale as the image. In other words, we need to know
 how far away the PCB is so that we can calculate its image width. That image width allows us to calculate the PNG
 width of our template for **jspcb**.
+
+Another consideration is template angle. For successful matching, the template must be rotated to match the imaged PCB.
+It's usually easy to fix the angle of the imaged PCB by simply clamping it to a fixed straight-edge.
+Fixing the PCB in this manner will reduce the number of possibly matching templates to at most four templates
+which can be tried in sequence. In fact, FireSight will automatically rotate your template,
+so you only need a single template at four angles.
+
+
