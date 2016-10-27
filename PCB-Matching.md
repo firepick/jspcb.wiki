@@ -7,7 +7,7 @@ the board designer place multiple [PCB fiducials](http://www.denatechnologies.co
 on a board so that the PnP machines can calibrate PCB position.
 
 For DIY hobbyists, creating ad hoc PCBs in low volumes, it may be interesting to
-skip FCB fiducials and just use the PCB itself as a matching template.
+skip PCB fiducials and just use the PCB itself as a matching template.
 Specifically, we can use **jspcb** to generate a computer vision matching template 
 from the Gerber files alone.
 
