@@ -64,4 +64,4 @@ FireSight uses OpenCV _matchTemplate_ to match a template within an image. It do
 and will return the position with the highest pixel-to-pixel correspondence. Because the correspondence is pixel-by-pixel,
 we have to make sure that our matching template is the same pixels/mm scale as the image. In other words, we need to know
 how far away the PCB is so that we can calculate its image width. That image width allows us to calculate the PNG
-width of our chosen subsection. 
+width of our template for **jspcb**.
