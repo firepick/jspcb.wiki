@@ -27,7 +27,7 @@ Using the Gerber files, **jspcb** quickly generates an image of the PCB that loo
 <a href="https://raw.githubusercontent.com/firepick/jspcb/master/doc/ruler-tmplt.png"> 
     <img src="https://raw.githubusercontent.com/firepick/jspcb/master/doc/ruler-tmplt.png" height=200px></a>
 
-With template in hand, we can use FireSight to find out the image location of our template:
+With template in hand, we can use FireSight to locate our template in the camera image:
 
 `firesight -p json/matchtemplate.json -i doc/ruler-cam.jpg -Dtmplt=/tmp/ruler-tmplt.png -o /tmp/match.png`
 
