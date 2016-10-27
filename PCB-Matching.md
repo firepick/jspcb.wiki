@@ -31,7 +31,7 @@ With template in hand, we can use FireSight to find out the image location of ou
 
 `firesight -p json/matchtemplate.json -i doc/ruler-cam.jpg -Dtmplt=/tmp/ruler-tmplt.png -o /tmp/match.png`
 
-FireSight quickly matches the PCB subsection and tells us that a single match occured at (160,229):
+FireSight quickly matches the PCB subsection and tells us that a single match occurred at (160,229):
 
 <pre>
 {
