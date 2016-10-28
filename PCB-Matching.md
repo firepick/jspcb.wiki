@@ -97,6 +97,9 @@ Fixing the PCB in this manner will reduce the number of possibly matching templa
 which can be tried in sequence. In fact, FireSight will automatically rotate your template,
 so you only need a single template at four angles.
 
+<a href="https://raw.githubusercontent.com/firepick/jspcb/master/doc/ruler-match270.png"> 
+    <img src="https://raw.githubusercontent.com/firepick/jspcb/master/doc/ruler-match270.png" height=200px></a>
+
 
 
 
