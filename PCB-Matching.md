@@ -98,8 +98,8 @@ which can be tried in sequence. In fact, FireSight will automatically rotate you
 so you only need a single template at four angles. Here's an example of a 270 degree match with the above template.
 Note that the FireSight pipline displays each match with different color rectangles (white is 270 degrees):
 
-<a href="https://raw.githubusercontent.com/firepick/jspcb/master/doc/ruler-cam90.png"> 
-    <img src="https://raw.githubusercontent.com/firepick/jspcb/master/doc/ruler-cam90.png" height=200px></a>
+<a href="https://raw.githubusercontent.com/firepick/jspcb/master/doc/ruler-cam90.jpg"> 
+    <img src="https://raw.githubusercontent.com/firepick/jspcb/master/doc/ruler-cam90.jpg" height=200px></a>
 <a href="https://raw.githubusercontent.com/firepick/jspcb/master/doc/ruler-match270.png"> 
     <img src="https://raw.githubusercontent.com/firepick/jspcb/master/doc/ruler-match270.png" height=200px></a>
 
