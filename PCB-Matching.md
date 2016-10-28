@@ -95,8 +95,11 @@ Another consideration is template angle. For successful matching, the template m
 It's usually easy to fix the angle of the imaged PCB by simply clamping it to a fixed straight-edge.
 Fixing the PCB in this manner will reduce the number of possibly matching templates to at most four templates
 which can be tried in sequence. In fact, FireSight will automatically rotate your template,
-so you only need a single template at four angles.
+so you only need a single template at four angles. Here's an example of a 270 degree match with the above template.
+Note that the FireSight pipline displays each match with different color rectangles (white is 270 degrees):
 
+<a href="https://raw.githubusercontent.com/firepick/jspcb/master/doc/ruler-cam90.png"> 
+    <img src="https://raw.githubusercontent.com/firepick/jspcb/master/doc/ruler-cam90.png" height=200px></a>
 <a href="https://raw.githubusercontent.com/firepick/jspcb/master/doc/ruler-match270.png"> 
     <img src="https://raw.githubusercontent.com/firepick/jspcb/master/doc/ruler-match270.png" height=200px></a>
 
