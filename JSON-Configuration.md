@@ -6,7 +6,7 @@ and more. It has a simple structure, with input attributes and output attributes
 The input attributes control which data files are read for your data transformation(s)
 
 | Attribute | Description |
-| :----: | :----: |
+| :----: | :---- |
 | verbose | Print diagnostic output if truee |
 | bounds.l | left edge of PCB bounding box (mm) |
 | bounds.t | top edge of PCB bounding box (mm) |
@@ -24,7 +24,7 @@ Output attributes control what files are generated and what
 transformations are applied.
 
 | Attribute | Description |
-| :----: | :----: |
+| :----: | :---- |
 | colors.board | CSS color for rendering PCB board (default #ddf) |
 | colors.outline | CSS color for rendering PCB board (default #f0f) |
 | colors.copper | CSS color for rendering PCB board (default #f80) |
