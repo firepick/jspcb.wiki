@@ -63,16 +63,21 @@ FireSight quickly matches the PCB subsection and tells us that a single match oc
 Yay! We located our PCB!
 
 ### Considerations
+#### Scale
 FireSight uses OpenCV _matchTemplate_ to match a template within an image. It does so by "sliding the template over the image", 
 and will return the position with the highest pixel-to-pixel correspondence. Because the correspondence is pixel-by-pixel,
 we have to make sure that our matching template is the same pixels/mm scale as the image. In other words, we need to know
 how far away the PCB is so that we can calculate its image width. That image width allows us to calculate the PNG
 width of our template for **jspcb**.
 
+#### Angle
 Another consideration is template angle. For successful matching, the template must be rotated to match the imaged PCB.
 It's usually easy to fix the angle of the imaged PCB by simply clamping it to a fixed straight-edge.
 Fixing the PCB in this manner will reduce the number of possibly matching templates to at most four templates
 which can be tried in sequence. In fact, FireSight will automatically rotate your template,
 so you only need a single template at four angles.
+
+
+
 
 
