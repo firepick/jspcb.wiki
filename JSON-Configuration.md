@@ -2,6 +2,31 @@
 The **jspcb** JSON configuration file supports everything you can do from the command line alone
 and more. It has a simple structure, with input attributes and output attributes.
 
+<pre>
+{
+    "gerberLayers": {
+        "gko":"gerber/ruler/Ruler.GKO",
+        "gtl":"gerber/ruler/Ruler.GTL",
+        "gts":"gerber/ruler/Ruler.GTS",
+        "gto":"gerber/ruler/Ruler.GTO"
+    },
+    "colors": { 
+        "board": "#000",
+        "outline": "#000",
+        "pad": "#fff",
+        "text": "#444",
+        "hole": "#000"
+    },
+    "png": {
+        "path": "/tmp/ruler.png",
+        "width": 800
+    },
+    "svg": { 
+        "path": "/tmp/ruler.svg"
+    }
+}
+</pre>
+
 ### Input Attributes
 The input attributes control which data files are read for your data transformation(s)
 
