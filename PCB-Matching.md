@@ -34,12 +34,14 @@ With template in hand, we can use FireSight to locate our template in the camera
 
 `firesight -p json/matchtemplate.json -i doc/ruler-cam.jpg -Dtmplt=/tmp/ruler-tmplt.png -o /tmp/match.png`
 
-FireSight quickly matches the PCB subsection and tells us that a single match occurred at (160,229):
+FireSight quickly matches the PCB subsection and tells us that a single match occurred at (160,229). The
+match was in FireSight stage _match0_, which matches the template rotated by 0 degrees. Other stages
+match different angles (i.e., 90, 180, 270):
 
 <pre>
 {
   "s1":{},
-  "matches":{
+  "match0":{
     "rects":[
       {
         "x":160.0,
@@ -50,10 +52,28 @@ FireSight quickly matches the PCB subsection and tells us that a single match oc
         "corr":"1"
       }
     ],
-    "maxVal":"0.673155",
+    "maxVal":"0.687064",
     "matches":1
   },
-  "s3":{}
+  "match90":{
+    "rects":[],
+    "maxVal":"0.218009",
+    "matches":0
+  },
+  "match180":{
+    "rects":[],
+    "maxVal":"0.237052",
+    "matches":0
+  },
+  "match270":{
+    "rects":[],
+    "maxVal":"0.17339",
+    "matches":0
+  },
+  "s6":{},
+  "s7":{},
+  "s8":{},
+  "s9":{}
 }
 </pre>
 
