@@ -20,9 +20,9 @@ The input attributes control which data files are read for your data transformat
 | eagle.path | EagleBRD file name |
 
 #### Bounds
-The `bounds` attribute normally specifies an optional view box for viewing a subsection
-of the PCB. The view box will default to the PCB bounding box if it can be found.
-Eagle BRD files provide the bounding box. There is, surprisingly, no industry standard
+The `bounds` attribute specifies the view box for viewing a subsection
+of the PCB. The view box will default to the PCB bounding box if the bounding box can be found.
+Eagle BRD files provide the bounding box. However, there is, surprisingly, no industry standard
 for Gerber file bounding boxes. Altium/Protel use the GKO Gerber file to specify board
 outline and **jspcb** will compute the bounding box from the GKO file if provided.
 
