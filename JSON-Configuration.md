@@ -42,7 +42,17 @@ The input attributes control which data files are read for your data transformat
 | gerberLayers.gts | Gerber top solder mask file (all exposed copper) |
 | gerberLayers.gtl | Gerber top copper file (includes covered traces) |
 | gerberLayers.gtp | Gerber top paste file (SMD paste pads) |
-| eagle.path | EagleBRD file name |
+| eagle.path | EagleBRD file name  |
+
+#### Gerber vs. Vendor file
+Gerber files are much faster to process than, for example, the Eagle BRD file, which is XML.
+Gerber files also correspond exactly to what you ordered from the PCB house. This makes
+Gerber files ideal for pick-and-place image processing.
+
+In contrast, vendor files such as Eagle BRD do offer deeper knowledge than Gerber files can provide.
+For example, the Eagle BRD knows what text goes where--the Gerber files will have rasterized text.
+The Eagle BRD also knows about component packages. SVG files generated from vendor files will
+therefore typically be very compact compared with SVG files generated from Gerber files.
 
 #### Bounds
 The `bounds` attribute specifies the view box for viewing a subsection
@@ -70,21 +80,22 @@ different Gerber file extensions, then just map files to their Altium equivalent
 Output attributes control what files are generated and what
 transformations are applied.
 
-| Attribute | Description |
-| ----: | :---- |
-| colors.board | CSS color for rendering PCB board (default #ddf) |
-| colors.copper | CSS color for rendering PCB board (default #f80) |
-| colors.hole | CSS color for rendering holes (default is layer color) |
-| colors.outline | CSS color for rendering PCB board (default #f0f) |
-| colors.pads | CSS color for rendering SMD pads (default is layer color) |
-| colors.rects | CSS color for rendering rectangles (default is layer color) |
-| colors.silkscreen | CSS color for rendering PCB silkscreen (default #fff) |
-| colors.text | CSS color for rendering text (default is layer color) |
-| csv.smdpads | Output file name for CSV file giving data about SMD pads |
-| csv.holes | Output file name for CSV file giving data about PCB holes |
-| png.path | Output file nam efor PNG image |
-| png.width | PNG image width (default 800) |
-| svg.path | Output file name for SVG |
+| Attribute | Default | Description |
+| ----: | :----: | :---- |
+| colors.board | #ddf | CSS color for rendering PCB board |
+| colors.border | none | CSS color for view border |
+| colors.copper | #f80 | CSS color for rendering PCB board |
+| colors.hole | (layer) | CSS color for rendering holes |
+| colors.outline | #f0f` | CSS color for rendering PCB board |
+| colors.pads | (layer) | CSS color for rendering SMD pads |
+| colors.rects | (layer) | CSS color for rendering rectangles |
+| colors.silkscreen | #fff | CSS color for rendering PCB silkscreen |
+| colors.text | (layer) | CSS color for rendering text |
+| csv.smdpads | -- | Output file name for CSV file giving data about SMD pads |
+| csv.holes | -- | Output file name for CSV file giving data about PCB holes |
+| png.path | -- | Output file nam efor PNG image |
+| png.width | 800 | PNG image width  |
+| svg.path | -- | Output file name for SVG |
 
 #### Colors
 Colors are semantic and can be used to color layers and or objects. Object
