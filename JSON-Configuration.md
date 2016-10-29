@@ -51,6 +51,13 @@ Eagle BRD files provide the bounding box. However, there is, surprisingly, no in
 for Gerber file bounding boxes. Altium/Protel use the GKO Gerber file to specify board
 outline and **jspcb** will compute the bounding box from the GKO file if provided.
 
+Although other vendors do not follow Altium's GKO convention,
+it is common to use zero-width apertures in defining the PCB outline.
+For example, SparkFun sfe-gerb274x.cam defines the board outline using
+zero-width apertures in the GTL copper layer. This means that you can
+use the SparkFun GTL file as a **jspcb** GKO file even if you don't
+need its content (perhaps because you are using the GTP top paste layer instead).
+
 If **jspcb** cannot determine the bounding box as described above, the view bounds
 must be specified in the JSON configuration file.
 
