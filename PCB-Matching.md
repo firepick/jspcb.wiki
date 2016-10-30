@@ -103,7 +103,28 @@ Note that the FireSight pipeline color codes the match for each angle (white is 
 <a href="https://raw.githubusercontent.com/firepick/jspcb/master/doc/ruler-match270.png"> 
     <img src="https://raw.githubusercontent.com/firepick/jspcb/master/doc/ruler-match270.png" height=200px></a>
 
+#### Silkscreen vs. Copper
+Michael Anton pointed out that silkscreen layers are frequently off by about 0.25mm from the copper layer.
+Because of this misalignment, it is best to use just two layers for creating a PCB matching template:
 
+* GKO to define board dimensions
+* GTP to match just the SMD pads
 
+For example, compare a silkscreen+copper template (sfe-gto.png) with a smd-pads-only template (sfe-gtp.png):
+
+sfe-gto.png&rarr;
+<a href="https://raw.githubusercontent.com/firepick/jspcb/master/doc/sfe-gto.png"> 
+    <img src="https://raw.githubusercontent.com/firepick/jspcb/master/doc/sfe-gto.png" height=200px></a>
+sfe-gtp.png&rarr;
+<a href="https://raw.githubusercontent.com/firepick/jspcb/master/doc/sfe-gtp.png"> 
+    <img src="https://raw.githubusercontent.com/firepick/jspcb/master/doc/sfe-gtp.png" height=200px></a>
+
+These two templates will match the same PCB region, but they match at slightly different positions.
+In fact, they are off by one pixel, which at this scale is about 0.25mm
+
+<a href="https://raw.githubusercontent.com/firepick/jspcb/master/doc/sfe-gto-match.png"> 
+    <img src="https://raw.githubusercontent.com/firepick/jspcb/master/doc/sfe-gto-match.png" height=200px></a>
+<a href="https://raw.githubusercontent.com/firepick/jspcb/master/doc/sfe-gtp-match.png"> 
+    <img src="https://raw.githubusercontent.com/firepick/jspcb/master/doc/sfe-gtp-match.png" height=200px></a>
 
 
