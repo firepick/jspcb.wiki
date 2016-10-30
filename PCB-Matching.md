@@ -122,10 +122,6 @@ sfe-gtp.png&rarr;
 These two templates will match the same PCB region, but they match at slightly different positions.
 In fact, they are off by one pixel, which at this scale is about 0.25mm
 
-<a href="https://raw.githubusercontent.com/firepick/jspcb/master/doc/sfe-gto-match.png"> 
-    <img src="https://raw.githubusercontent.com/firepick/jspcb/master/doc/sfe-gto-match.png" height=300px></a>
-<a href="https://raw.githubusercontent.com/firepick/jspcb/master/doc/sfe-gtp-match.png"> 
-    <img src="https://raw.githubusercontent.com/firepick/jspcb/master/doc/sfe-gtp-match.png" height=300px></a>
 
 <pre>
 ...sfe-gto...
@@ -144,6 +140,8 @@ In fact, they are off by one pixel, which at this scale is about 0.25mm
     "matches":1
   }, ...
 </pre>
+<a href="https://raw.githubusercontent.com/firepick/jspcb/master/doc/sfe-gto-match.png"> 
+    <img src="https://raw.githubusercontent.com/firepick/jspcb/master/doc/sfe-gto-match.png" height=300px></a>
 
 <pre>
 ...sfe-gtp...
@@ -162,4 +160,6 @@ In fact, they are off by one pixel, which at this scale is about 0.25mm
     "matches":1
   }, ...
 </pre>
+<a href="https://raw.githubusercontent.com/firepick/jspcb/master/doc/sfe-gtp-match.png"> 
+    <img src="https://raw.githubusercontent.com/firepick/jspcb/master/doc/sfe-gtp-match.png" height=300px></a>
 
