@@ -130,4 +130,5 @@ In fact, they are off by one pixel, which at this scale is about 0.25mm
 | sfe-gto.png | sfe-gtp.png |
 | :----: | :----: |
 | ( x:166.0, y:159.0 } | ( x:16y.0, y:159.0 } | 
-| Notice that silkscreen in camera image is indeed shifted left slightly from Gerber template image | |
+
+Notice that silkscreen in camera image is indeed shifted left slightly from Gerber template image.
