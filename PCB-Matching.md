@@ -122,44 +122,12 @@ sfe-gtp.png&rarr;
 These two templates will match the same PCB region, but they match at slightly different positions.
 In fact, they are off by one pixel, which at this scale is about 0.25mm
 
-
-<pre>
-...sfe-gto...
-  "match270":{
-    "rects":[
-      {
-        "x":166.0,  
-        "y":159.0,
-        "width":100.0,
-        "height":100.0,
-        "angle":-270.0,
-        "corr":"1"
-      }
-    ],
-    "maxVal":"0.581472",
-    "matches":1
-  }, ...
-</pre>
 <a href="https://raw.githubusercontent.com/firepick/jspcb/master/doc/sfe-gto-match.png"> 
     <img src="https://raw.githubusercontent.com/firepick/jspcb/master/doc/sfe-gto-match.png" height=300px></a>
-
-<pre>
-...sfe-gtp...
-  "match270":{
-    "rects":[
-      {
-        "x":167.0,  
-        "y":159.0,
-        "width":100.0,
-        "height":100.0,
-        "angle":-270.0,
-        "corr":"1"
-      }
-    ],
-    "maxVal":"0.459251",
-    "matches":1
-  }, ...
-</pre>
 <a href="https://raw.githubusercontent.com/firepick/jspcb/master/doc/sfe-gtp-match.png"> 
     <img src="https://raw.githubusercontent.com/firepick/jspcb/master/doc/sfe-gtp-match.png" height=300px></a>
 
+| sfe-gto.png | sfe-gtp.png |
+| :----: | :----: |
+| ( x:166.0, y:159.0 } | ( x:16y.0, y:159.0 } | 
+| Notice that silkscreen in camera image is indeed shifted left slightly from Gerber template image | |
