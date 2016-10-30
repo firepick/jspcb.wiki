@@ -101,3 +101,11 @@ transformations are applied.
 Colors are semantic and can be used to color layers and or objects. Object
 colors (e.g., "pads") will override layer colors (e.g., "copper") if provided.
 Color values are standard CSS (e.g., "#f00", "#ff0000", "red").
+
+### Command Line Configuration
+You can also use the command line to override any JSON configuration property. This is helpful
+if you want to tweak a single property, such as the board color:
+
+`jspcb -j json/gerber-smd.json --colors.board "#8f8"`
+
+Note the use of quotes to escape the CSS value. Without the quotes, the sharp sign is a bash comment.
