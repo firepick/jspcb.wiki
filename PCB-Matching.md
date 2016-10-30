@@ -127,4 +127,39 @@ In fact, they are off by one pixel, which at this scale is about 0.25mm
 <a href="https://raw.githubusercontent.com/firepick/jspcb/master/doc/sfe-gtp-match.png"> 
     <img src="https://raw.githubusercontent.com/firepick/jspcb/master/doc/sfe-gtp-match.png" height=300px></a>
 
+<pre>
+...sfe-gto...
+  "match270":{
+    "rects":[
+      {
+        "x":166.0,  
+        "y":159.0,
+        "width":100.0,
+        "height":100.0,
+        "angle":-270.0,
+        "corr":"1"
+      }
+    ],
+    "maxVal":"0.581472",
+    "matches":1
+  }, ...
+</pre>
+
+<pre>
+...sfe-gtp...
+  "match270":{
+    "rects":[
+      {
+        "x":167.0,  
+        "y":159.0,
+        "width":100.0,
+        "height":100.0,
+        "angle":-270.0,
+        "corr":"1"
+      }
+    ],
+    "maxVal":"0.459251",
+    "matches":1
+  }, ...
+</pre>
 
