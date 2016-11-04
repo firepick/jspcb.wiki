@@ -33,10 +33,10 @@ The input attributes control which data files are read for your data transformat
 | Attribute | Description |
 | ----: | :---- |
 | verbose | Print diagnostic output if true |
-| bounds.l | left edge mm position of PCB view box (default is bounding box) |
-| bounds.t | top edge mm position of PCB view box (default is bounding box) |
-| bounds.r | right edge mm position of PCB view box (default is bounding box) |
-| bounds.b | bottom edge mm position of PCB view box (default is bounding box) |
+| bounds.l | left edge mm position of PCB bounding box (calculated by default) |
+| bounds.t | top edge mm position of PCB bounding box (calculated by default) |
+| bounds.r | right edge mm position of PCB bounding box (calculated by default) |
+| bounds.b | bottom edge mm position of PCB bounding box (calculated by default) |
 | gerberLayers.gko | Gerber keepout file giving board dimension |
 | gerberLayers.gto | Gerber top silkscreen file |
 | gerberLayers.gts | Gerber top solder mask file (all exposed copper) |
@@ -91,16 +91,24 @@ transformations are applied.
 | colors.rects | (layer) | CSS color for rendering rectangles |
 | colors.silkscreen | #fff | CSS color for rendering PCB silkscreen |
 | colors.text | (layer) | CSS color for rendering text |
+| colors.view | #fff | CSS color for view background |
+| colors.viewBorder | none | CSS color for view border |
 | csv.smdpads | -- | Output file name for CSV file giving data about SMD pads |
 | csv.holes | -- | Output file name for CSV file giving data about PCB holes |
+| json.path | -- | Output file for JSON PCB description |
+| json.holes | false | Include holes in JSON PCB description |
 | png.path | -- | Output file nam efor PNG image |
 | png.width | 800 | PNG image width  |
 | svg.path | -- | Output file name for SVG |
+| view.l | bounds.l| left edge mm position of view box |
+| view.t | bounds.t| top edge mm position of view box |
+| view.r | bounds.r| right edge mm position of view box |
+| view.b | bounds.b| bottom edge mm position of view box |
 
 #### Colors
 Colors are semantic and can be used to color layers and or objects. Object
 colors (e.g., "pads") will override layer colors (e.g., "copper") if provided.
-Color values are standard CSS (e.g., "#f00", "#ff0000", "red").
+Color values are standard CSS (e.g., "#f00", "#ff0000", "red", "none").
 
 ### Command Line Configuration
 You can also use the command line to override any JSON configuration property. This is helpful
