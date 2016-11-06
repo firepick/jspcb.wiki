@@ -43,6 +43,7 @@ The input attributes control which data files are read for your data transformat
 | gerberLayers.gtl | Gerber top copper file (includes covered traces) |
 | gerberLayers.gtp | Gerber top paste file (SMD paste pads) |
 | eagle.path | EagleBRD file name  |
+| precision | digits of precision (default is 3) |
 
 #### Gerber vs. Vendor file
 Gerber files are much faster to process than, for example, the Eagle BRD file, which is XML.
